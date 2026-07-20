@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="nav-container">
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Demos <i class="fa-solid fa-angle-down"></i></a></li>
+
+            <li><a href="index.html">Shop <i class="fa-solid fa-angle-down"></i></a></li>
+
+            <li><a href="index.html">Pages <i class="fa-solid fa-angle-down"></i></a></li>
+
+            <li><a href="index.html">Elements <i class="fa-solid fa-angle-down"></i></a></li>
+
+            <li><a href="index.html">Core Features <i class="fa-solid fa-angle-down"></i></a></li>
+
+            <li><a href="index.html">More <i class="fa-solid fa-angle-down"></i></a></li>
+
+        </ul>
+
+        <div class="nav-right">
+
+            <a href="#">
+                <i class="fa-regular fa-gem"></i>
+                Special Offers
+            </a>
+
+            <span>|</span>
+
+            <a href="#">
+                Recent Viewed
+            </a>
+
+            
+
+        </div>
+         <div class="nav-utility">
+            <a href="index.html">Special Offers</a><span style="color: white;">|</span>
+            <a href="login.html">Login</a>
+        </div>
+
+    </div>
+
+</nav>
+<section class="category-section">
+
+    <div class="items">
+
+        <div class="item">
+            <img src="https://html.getunimart.com/assets/images/catagory-img/cat-img-01.webp" alt="">
+            <p>Apple Phone</p>
+        </div>
+
+        <div class="item">
+            <img src="https://html.getunimart.com/assets/images/catagory-img/cat-img-02.webp" alt="">
+            <p>Jacket & Polo</p>
+        </div>
+
+        <div class="item">
+            <img src="https://html.getunimart.com/assets/images/catagory-img/cat-img-03.webp" alt="">
+            <p>Printer & Ink</p>
+        </div>
+
+        <div class="item">
+            <img src="https://html.getunimart.com/assets/images/catagory-img/cat-img-04.webp" alt="">
+            <p>Doll Panda</p>
+        </div>
+
+        <div class="item">
+            <img src="https://html.getunimart.com/assets/images/catagory-img/cat-img-05.webp" alt="">
+            <p>VIP Chair</p>
+        </div>
+
+        <div class="item">
+            <img src="https://html.getunimart.com/assets/images/catagory-img/cat-img-06.webp" alt="">
+            <p>Stylish Bags</p>
+        </div>
+
+        
+
+    </div>
+
+</section>
+<br>
+<br>
+<hr>
+<section class="main">
+    <aside class="filter-sidebar">
+
+    <h3 class="filter-title">
+        <i class="fa-solid fa-sliders"></i>
+        Filter & Refine
+    </h3>
+
+
+
+    <section class="filter-box">
+
+        <div class="filter-heading">
+            <h4>Categories</h4>
+            <i class="fa-solid fa-angle-up"></i>
+        </div>
+
+        <label>
+            <input type="checkbox">
+            Accessories
+            <span>(96)</span>
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Best Seller
+            <span>(12)</span>
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Computers & Tablets
+            <span>(67)</span>
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Home Audio & Theatre
+            <span>(30)</span>
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Home Theatre Accessories
+            <span>(89)</span>
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Media Streamers
+            <span>(37)</span>
+        </label>
+    
+        <hr>
+        <br>
+
+
+        <div class="filter-heading">
+            <h4>Customer Reviews</h4>
+            </div>
+            <div class="rating">
+                ★★★★☆
+                <span class="active">& up</span>
+
+            </div>
+            <div class="rating">
+                ★★★★☆
+                <span class="active">& up</span>
+                
+            </div>
+            <div class="rating">
+                ★★★☆☆
+                <span>& up</span>
+                
+            </div>
+            <div class="rating">
+                ★★☆☆☆
+                <span class="active">& up</span>
+                
+            </div>
+            <br>
+            <hr>
+    </div>
+    <div class="filter-heading">
+        <h4>Filter by Price</h4>
+        <div class="dropdown-icon">
+            <i class="fa-solid fa-angle-down"></i>
+
+        </div>
+    </div>
+    <div class="section-body">
+        <label class="filter-item" >
+            <input type="checkbox">
+            Under $25
+            <span class="count">(9)</span>
+        </label>
+        
+        <label class="filter-item">
+            <input type="checkbox">
+            $25 to $50
+            <span class="count">(12)</span>
+        </label>
+        <label class="filter-item">
+            <input type="checkbox">
+            $50 to $100
+            <span class="count">(67)</span>
+        </label>
+        <label class="filter-item">
+            <input type="checkbox">
+            $100 to $200
+            <span class="count">(30)</span>
+        </label>
+        <label class="filter-item">
+            <input type="checkbox">
+            $200 & Above
+            <span class="count">(89)</span>
+        </label>
+         <input type="range" id="priceSlider" min="50" max="1700" >
+        <div class="price-range-label"> 
+            <span>$30 - $700</span>
+           
+        </div>
+            <div class="price-inputs">
+
+            </div>
+    </div>
+    <br>
+    <hr>
+    <br>
+            <div class="filter-heading">
+                                <h4>Filter by color</h4>
+                                <i class="fa-solid fa-chevron-up"></i>
+            </div>
+                    <div class="section-body">
+                        <label class="color"><input type="checkbox" style="accent-color: red;">Red <span
+                                class="count">(24)</span></label>
+                        <label class="color"><input type="checkbox" style="accent-color: blue;">Blue <span
+                                class="count">(13)</span></label>
+                        <label class="color"><input type="checkbox" style="accent-color: white;">White<span
+                                class="count">(45)</span></label>
+                        <label class="color"><input type="checkbox" style="accent-color: black;">Black<span
+                                class="count">(53)</span></label>
+                        <label class="color"><input type="checkbox" style="accent-color: green;">Greeen <span
+                                class="count">(14)</span></label>
+                        <label class="color"><input type="checkbox" style="accent-color: aqua;">Aqua <span
+                                class="count">(40)</span></label>
+                     </div>
+            </aside>
+
+    
+
+    
+<div class="product">
+
+    <div class="product-card">
+
+        <span class="badge">SALE</span>
+
+        <img src="https://html.getunimart.com/assets/images/product-img/electronics/electronics-bg-trans-10-a-1-hover.webp" alt="">
+
+        <div class="product-info">
+
+            <p class="category">Laptop</p>
+
+            <h3>Apple MacBook Air M2 Chip 13"</h3>
+
+            <div class="rating">
+                ★★★★★
+                <span>(32 Reviews)</span>
+            </div>
+
+            <div class="price">
+
+                <span class="new-price">$999</span>
+
+                <span class="old-price">$1199</span>
+
+            </div>
+
+            <button class="cart-btn">
+                🛒 Add To Cart
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="product-card">
+
+        <img src="https://html.getunimart.com/assets/images/product-img/electronics/electronics-bg-trans-03-a-1-hover.webp" alt="">
+
+        <div class="product-info">
+
+            <p class="category">Smart Watch</p>
+
+            <h3>Apple Watch Series 9 GPS</h3>
+
+            <div class="rating">
+                ★★★★☆
+                <span>(18 Reviews)</span>
+            </div>
+
+            <div class="price">
+
+                <span class="new-price">$449</span>
+
+                <span class="old-price">$499</span>
+
+            </div>
+
+            <button class="cart-btn">
+                🛒 Add To Cart
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="product-card">
+
+        <span class="badge new">NEW</span>
+
+        <img src="https://html.getunimart.com/assets/images/product-img/electronics/electronics-bg-trans-12-a-1-hover.webp" alt="">
+
+        <div class="product-info">
+
+            <p class="category">Camera</p>
+
+            <h3>Canon EOS R50 Mirrorless Camera</h3>
+
+            <div class="rating">
+                ★★★★★
+                <span>(40 Reviews)</span>
+            </div>
+
+            <div class="price">
+
+                <span class="new-price">$799</span>
+
+                <span class="old-price">$950</span>
+
+            </div>
+
+            <button class="cart-btn">
+                🛒 Add To Cart
+            </button>
+
+        </div>
+
+    </div>
+    <div class="product-card">
+
+        <img src="https://html.getunimart.com/assets/images/product-img/electronics/electronics-bg-trans-03-a-1-hover.webp" alt="">
+
+        <div class="product-info">
+
+            <p class="category">Smart Watch</p>
+
+            <h3>Apple Watch Series 9 GPS</h3>
+
+            <div class="rating">
+                ★★★★☆
+                <span>(18 Reviews)</span>
+            </div>
+
+            <div class="price">
+
+                <span class="new-price">$449</span>
+
+                <span class="old-price">$499</span>
+
+            </div>
+
+            <button class="cart-btn">
+                🛒 Add To Cart
+            </button>
+
+        </div>
+
+    </div>
+     <div class="product-card">
+
+        <img src="https://i5.walmartimages.com/asr/042d9bfb-c8c5-4524-bae3-9c825b3f0946_1.89939f9593e4c1c3787ae4e595a4a6c6.jpeg" alt="">
+
+        <div class="product-info">
+
+            <p class="category">Headphones</p>
+
+            <h3>Beats Wireless Earbuds with Charging Case - Bluetooth In-Ear Headphones</h3>
+
+            <div class="rating">
+                ★★★★★
+                <span>(46 Reviews)</span>
+            </div>
+
+            <div class="price">
+
+                <span class="new-price">$179</span>
+
+                <span class="old-price">$295</span>
+
+            </div>
+
+            <button class="cart-btn">
+                🛒 Add To Cart
+            </button>
+
+        </div>
+
+    </div>
+     <div class="product-card">
+
+        <img src="https://html.getunimart.com/assets/images/product-img/electronics/electronics-bg-trans-11-a-1-hover.webp" alt="">
+
+        <div class="product-info">
+
+            <p class="category">Camera & Photos</p>
+
+            <h3>APPLE iPHONE 16promax 6200u with 12GB RAM phone</h3>
+
+            <div class="rating">
+                ★★★★☆
+                <span>(46 Reviews)</span>
+            </div>
+
+            <div class="price">
+
+                <span class="new-price">$189.59</span>
+
+                <span class="old-price">$295.00</span>
+
+            </div>
+
+            <button class="cart-btn">
+                🛒 Add To Cart
+            </button>
+
+        </div>
+
+    </div>
+     
+</div>
+</section>
+<br>
+<br>
+<hr>
+  <footer class="site-footer">
+        <div class="footer-main">
+            <div class="footer-container">
+
+                <div class="footer-column brand-column">
+                    <div class="footer-logo">
+                        <img src="https://html.getunimart.com/assets/images/logo/logo.webp" alt="UNIMART Logo">
+                    </div>
+                    <p class="brand-description">
+                        It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum
+                        passages, and more recently with desktop publishing software.
+                    </p>
+                    <div class="app-downloads">
+                        <p class="download-title">Download App on Mobile:</p>
+                        <a href="#" class="app-btn"><img src="https://html.getunimart.com/assets/images/footer/apple-store-logo.webp" alt="Download on the App Store"></a>
+                        <a href="#" class="app-btn"><img src="https://html.getunimart.com/assets/images/footer/apple-store-logo.webp" alt="Get it on Google Play"></a>
+                    </div>
+                    <div class="newsletter-section">
+                        <p>Subscribe and get discount 20% Off</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter email" required>
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                    <div class="footer-support">
+                        <p>Need help? Call now!</p>
+                        <a href="tel:50080085885" class="support-phone">(500) 8001 8588-5</a>
+                    </div>
+                </div>
+                
+
+            </div>
+        </div>
+
+<footer class="footer-bottom">
+
+    <div class="footer-container">
+
+        
+
+        <div class="follow-us">
+
+            <span>Follow Us :</span>
+
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#"><i class="fa-brands fa-telegram"></i></a>
+
+        </div>
+
+       
+
+        <div class="copyright">
+
+            Copyright © 2026 <strong>Unimart HTML Template.</strong>
+
+        </div>
+</footer>
+
+</body>
+</html>
